@@ -1,0 +1,5 @@
+id:ID,name,:LABEL,description,hpo_id
+node_example_1,示例症状,症状,格式示例：示例症状节点,HP:0000572
+node_example_2,示例病因,病因,格式示例：示例病因节点,
+node_example_3,示例疾病,疾病,格式示例：示例疾病节点,HP:0007663
+node_example_4,示例药物,药物,格式示例：示例药物节点,

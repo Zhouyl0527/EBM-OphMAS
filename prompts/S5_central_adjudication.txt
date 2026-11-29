@@ -1,0 +1,45 @@
+# Ophthalmic differential-diagnosis report
+
+## I. Patient baseline information
+
+1. Clinical history and symptoms: {input_clinical_context}
+2. Patient profile: {patient_profile_context}
+
+## II. Candidate-by-candidate differential diagnosis
+
+{differential_diagnosis_context}
+
+For each candidate, using the patient's clinical history and symptoms and citing only the reference indices supplied below, you must complete:
+
+1. Evidence supporting the diagnosis (cite literature with [1][2], preferring GRADE high/moderate/ungraded evidence; cite cases as [Case1][Case2]; if there is no citation, state "no relevant evidence-based support")
+2. Evidence for exclusion / against the diagnosis (cite likewise; if none, state "no relevant evidence-based support")
+3. Explicit conclusion: retain or exclude; if excluding, record the disease's **HP code**
+
+## III. Final diagnosis and clinical recommendations
+
+1. Final retained diagnosis queue ranked by confidence
+2. Core differential-diagnosis reasoning
+3. Recommended next-step examination plan (must incorporate the patient profile)
+4. Clinical management and treatment recommendations (must incorporate the patient profile and be individualised to age, comorbidities, treatment preference and economic situation)
+
+[Reference indices for reasoning only; do NOT write them into the report body above]
+
+{general_knowledge_context}
+
+{similar_cases_context}
+
+---
+
+# Final-rollback variant
+
+When the maximum rollback depth is reached, the same prompt is re-used with three changes:
+
+1. The title is marked "(maximum rollback depth reached; LLM fallback diagnosis)".
+2. Section II becomes "LLM disease-diagnosis analysis", which directly proposes 3-5 most-likely blinding eye diseases with name/code, supporting evidence and differential points.
+3. `diagnosis_status` must be 1 with a non-empty `retained_diseases_list`.
+
+# Output contract (strict JSON)
+
+- `excluded_disease_codes`: excluded disease codes
+- `retained_diseases_list`: retained diseases ranked by confidence, each with rank, Chinese and English names and codes
+- `diagnosis_status`: 1 when diseases remain and diagnosis ends; 0 when all candidates are excluded and self-reflection is triggered

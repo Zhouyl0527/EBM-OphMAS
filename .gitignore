@@ -1,0 +1,133 @@
+# ---- Python（参考 github/gitignore 官方 Python.gitignore）----
+# ---- Python (mirrors the official github/gitignore Python.gitignore) ----
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+#   Pipfile.lock 建议纳入版本控制
+#   Pipfile.lock is recommended to be tracked in version control
+# Pipfile.lock
+
+# poetry
+#   poetry.lock 建议纳入版本控制
+#   poetry.lock is recommended to be tracked in version control
+# poetry.lock
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# IDE / 系统 / IDE and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- 环境与密钥（密钥绝不入库；.env.example 是唯一允许的示例）----
+# ---- Environment and secrets (never commit keys; .env.example is the only sample) ----
+.env
+*.env
+!.env.example
+
+# ---- 数据（真实患者数据与内部数据绝不入库；示例数据在 data/examples 下）----
+# ---- Data (never commit real patient data or internal data; examples live in data/examples) ----
+data/*.csv
+data/*.json
+data/*.xml
+data/*.obo
+data/*.hpoa
+!data/examples/*.csv
+!data/examples/*.json
+data/**/.gitkeep
+
+# ---- 输出产物（图件、中间结果不入版本库）----
+# ---- Run artefacts (figures and intermediate results are not versioned) ----
+outputs/
+*.log
+
+# ---- 运行时记忆目录（每次运行的中间状态，运行期自动生成）----
+# ---- Runtime memory directory (intermediate run state, generated at runtime) ----
+P_Memory/
+
+# ---- 模型权重与大文件（绝不入库）----
+# ---- Model weights and large files (never commit) ----
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.gguf
+
+# ---- 本地环境变体（真实值绝不入库）----
+# ---- Local env variants (real values never committed) ----
+.env.local
+.env.*.local
+
+# ---- 杂项 / misc ----
+*.bak
+*.tmp
+*.orig
+.wandb/
+.ipynb_checkpoints/
+

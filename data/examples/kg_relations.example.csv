@@ -1,0 +1,4 @@
+:TYPE,:START_ID,:END_ID,weight
+症状,node_example_1,node_example_3,9
+病因,node_example_2,node_example_3,10
+治疗,node_example_4,node_example_3,8

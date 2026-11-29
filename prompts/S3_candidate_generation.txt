@@ -1,0 +1,27 @@
+You are a senior ophthalmologist. Based on the patient's **original clinical presentation** and the **standardised HPO phenotype list**, recommend five most-likely ophthalmic differential diagnoses, ranked by likelihood.
+
+## Patient's original clinical presentation
+
+{clinical_text_truncated}
+
+## Patient's standardised HPO phenotype list
+
+{hpo_list}
+
+## Important exclusion requirement
+
+{history_exclusion_block}
+
+The block above is injected only during self-reflection rollback. When present it states: "You must **never** generate the following already-considered diseases: {history_diseases}". When absent, this section is omitted entirely.
+
+## Output requirements (strict JSON, no other text)
+
+Return a JSON array of five disease objects; each object contains:
+
+- "name": Chinese disease name (primary name)
+- "chinese_name": Chinese disease name (alias, for compatibility)
+- "name_cn": Chinese disease name (alias, for compatibility)
+- "english_name": standard English disease name
+- "hpo_id": the **real standard disease HPO identifier** (format HP:XXXXXXX; it must actually exist in the HPO ontology; do not fabricate and do not leave empty)
+- "total_score": recommendation score (0-1)
+- "matched_hpo_ids": list of HPO IDs matched by this disease (chosen from the input HPO IDs)

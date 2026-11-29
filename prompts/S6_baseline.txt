@@ -1,0 +1,42 @@
+You are an experienced ophthalmologist. Based on the ophthalmic clinical record below, complete the disease-diagnosis task.
+
+# Task requirements
+
+1. **Top-5 diagnoses**: list, in descending order of confidence, up to five of the most likely ophthalmic diseases.
+2. **Diagnostic process**: for each disease, analyse in detail the evidence supporting the diagnosis and the evidence against / requiring exclusion.
+3. **Output format**: strictly follow the Markdown format below; do not change the section headings or structure.
+
+# Clinical record text
+
+{input_clinical_context}
+
+# Output format
+
+# Ophthalmic differential-diagnosis report
+
+# I. Patient baseline information
+
+1. Clinical history and symptoms: (copy the clinical record text above in full here)
+2. Patient profile:
+
+# II. Candidate-by-candidate differential diagnosis
+
+# Candidate 1: (Chinese disease name)
+
+- Evidence supporting the diagnosis: (detailed analysis)
+- Evidence for exclusion / against: (if none, write "no obvious basis for exclusion")
+- Explicit conclusion: retain
+
+# Candidate 2 ... through Candidate 5: (same structure as Candidate 1)
+
+# III. Final diagnosis and clinical recommendations
+
+1. Retained diagnoses ranked by confidence:
+   1. ...
+   2. ...
+   3. ...
+   4. ...
+   5. ...
+2. Core differential-diagnosis reasoning: (summarise your diagnostic reasoning here)
+3. Recommended next-step examination:
+4. Clinical management and treatment:

@@ -1,0 +1,22 @@
+# Ophthalmic patient-profile extraction task
+
+## Mandatory rules
+
+1. **No fabrication**: every item must come 100% from the patient clinical text below; any field not mentioned in the source must be filled with "Unknown".
+2. **Extract only explicit information**: no subjective inference, completion or association.
+3. **Strict JSON**: output JSON only, with no other text, comments or Markdown.
+4. **Field names must match exactly**: use the field names in the given template; do not modify them.
+
+## Patient clinical text
+
+{clinical_text}
+
+## Output template
+
+{format_template}
+
+## Template fields (all default to "Unknown")
+
+- basic_info: age, gender, occupation, residence, nation
+- clinical_features: past_systemic_history, past_ocular_history, surgery_history, allergy_history, treatment_history, disease_course, visual_acuity, comorbidities, treatment_contraindications
+- preferences_constraints: treatment_intention, economic_condition, follow_up_compliance, core_demands
