@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Jian Wu, Yulin Zhou, Zhike Han, and Ningli Wang
+# Henan Academy of Innovations in Medical Science; Hangzhou City University; Zhejiang University Zhongyuan Institute
+# SPDX-License-Identifier: Apache-2.0
 """
 患者个人画像提取工具：从临床文本提取结构化患者画像（严格对齐 EBM 字段）
 Patient-profile extractor: builds a structured patient profile from clinical text, aligned

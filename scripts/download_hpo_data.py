@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# Copyright (c) 2026 Jian Wu, Yulin Zhou, Zhike Han, and Ningli Wang
+# Henan Academy of Innovations in Medical Science; Hangzhou City University; Zhejiang University Zhongyuan Institute
+# SPDX-License-Identifier: Apache-2.0
 """
 HPO / Orphanet 公开数据下载脚本
 HPO / Orphanet public-data download script

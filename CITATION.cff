@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use EBM-OphMAS in your research, please cite this software."
+title: "EBM-OphMAS: Evidence-Based Medicine Ophthalmic Multi-Agent System"
+version: 0.1.0
+date-released: "2026-12-02"
+authors:
+  - family-names: Wu
+    given-names: Jian
+  - family-names: Zhou
+    given-names: Yulin
+  - family-names: Han
+    given-names: Zhike
+  - family-names: Wang
+    given-names: Ningli
+repository-code: "https://github.com/Zhouyl0527/EBM-OphMAS"
+license: Apache-2.0
+keywords:
+  - ophthalmology
+  - multi-agent system
+  - evidence-based medicine
+  - differential diagnosis
+  - human phenotype ontology
