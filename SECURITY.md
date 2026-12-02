@@ -13,7 +13,7 @@ Do **not** open a public GitHub issue for security problems.
 
 Please report vulnerabilities privately to the maintainers:
 
-- Email: **hanzk@hzcu.edu.cn** (replace at release)
+- Email: **hanzk@hzcu.edu.cn**
 - You should expect a response within **72 hours**.
 
 Include as much detail as possible:

@@ -4,10 +4,8 @@
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/python-3.10+-blue.svg)
-![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.TODO-lightgrey.svg)
-[![CI](https://img.shields.io/badge/CI-pending-lightgrey.svg)](#)
 
-> 仓库地址 / Repository: https://github.com/Zhouyl0527/EBM-OphMAS （发布时替换占位符 / replace placeholders at release）
+> 仓库地址 / Repository: https://github.com/Zhouyl0527/EBM-OphMAS
 
 EBM-OphMAS 面向眼科临床诊断：将结构化临床文本经
 "HPO 表型标准化 → 多源证据检索（知识图谱 / 病例库 / 学术文献 / 网络）→ 循证推理
@@ -136,10 +134,14 @@ structured clinical text ──► P01 phenotype analysis ──► standardised
 
 ## 引用 / Citation
 
-本仓库对应论文正在投稿于 *npj Digital Medicine*（投稿中）。论文标题与作者信息将在
-录用后补充。
-The associated manuscript is under review at *npj Digital Medicine*. Title and author
-information will be added upon acceptance.
+```bibtex
+@software{ebm_ophmas,
+  author  = {Wu, Jian and Zhou, Yulin and Han, Zhike and Wang, Ningli},
+  title   = {EBM-OphMAS: Evidence-Based Medicine Ophthalmic Multi-Agent System},
+  year    = {2026},
+  url     = {https://github.com/Zhouyl0527/EBM-OphMAS}
+}
+```
 
 ## 许可证 / License
 
@@ -148,22 +150,6 @@ information will be added upon acceptance.
 `data/examples/*.csv` 仅用于演示格式，禁止用于临床决策或形成研究结论。
 The example CSVs are for format demonstration only and must not be used for clinical
 decision-making or research conclusions.
-
-## 引用 / Citation
-
-论文录用后请按期刊正式引用格式引用；代码版本建议同时引用 Zenodo DOI（见 release）。
-Please cite the manuscript upon acceptance; for the software version, also cite the
-Zenodo DOI attached to the release. A placeholder BibTeX block:
-
-```bibtex
-@software{ebm_ophmas,
-  author  = {TODO: author list},
-  title   = {EBM-OphMAS: Evidence-Based Medicine Ophthalmic Multi-Agent System},
-  year    = {2026},
-  url     = {https://github.com/Zhouyl0527/EBM-OphMAS},
-  doi     = {10.5281/zenodo.TODO}
-}
-```
 
 ## 联系方式 / Contact
 

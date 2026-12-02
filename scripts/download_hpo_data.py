@@ -65,7 +65,7 @@ def main() -> None:
     parser.add_argument(
         "--output-dir",
         default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"),
-        help="输出目录（默认仓库根目录下 data/）/ output directory (default: <repo>/data/)",
+        help="输出目录（默认仓库根目录下 data/）/ output directory (default: the repository's data/ directory)",
     )
     args = parser.parse_args()
 

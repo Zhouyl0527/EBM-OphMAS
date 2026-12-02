@@ -1,14 +1,5 @@
 # Data and Code Availability / 数据与代码可用性声明
 
-> This statement is used both as a repository document and as the basis for the
-> *Data Availability* and *Code availability* sections of the manuscript. All
-> repository identifiers and DOIs below are placeholders (`TODO`) until the
-> release is actually created; do not copy a placeholder into the manuscript
-> without replacing it.
->
-> 本声明同时作为仓库文档与论文 Data / Code availability 章节的底稿。文中所有仓库
-> 链接与 DOI 均为占位符（`TODO`），正式发布前必须替换，切勿把占位符写入论文。
-
 ## Code availability / 代码可用性
 
 The full source code of EBM-OphMAS (agent orchestration, retrieval tools,
@@ -16,7 +7,6 @@ differential-diagnosis module, prompt templates S1–S7, and knowledge-graph
 construction scripts) is released under the Apache License 2.0 and is available at:
 
 - Repository: https://github.com/Zhouyl0527/EBM-OphMAS
-- Archived software release (with Zenodo DOI): https://doi.org/10.5281/zenodo.TODO  *(fill after first release)*
 
 The code is supplied as a single generic version with no real patient data and
 no model weights. The LLM core is invoked through any OpenAI-compatible endpoint
@@ -60,5 +50,3 @@ beyond what is necessary to reproduce the reported analyses.
 - [x] **Accessible**: code retrievable over HTTPS under Apache-2.0.
 - [x] **Interoperable**: Python 3.10+, CSV/JSON interfaces, documented env vars.
 - [x] **Reusable**: license (Apache-2.0), citation block in README, provenance table above.
-- [ ] DOI badge in README — replace `10.5281/zenodo.TODO` after the first Zenodo release.
-- [ ] Corresponding-author email — replace `hanzk@hzcu.edu.cn`.
